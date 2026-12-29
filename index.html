@@ -52,6 +52,7 @@ section {
 }
 h1 { font-size: 26px; line-height: 1.3; margin: 0 0 4px; }
 h2 { font-size: 18px; margin: 28px 0 8px; }
+h3 { font-size: 16px; margin: 20px 0 8px; }
 p, ul { margin: 8px 0; }
 ul { padding-left: 22px; }
 li { margin: 4px 0; }
@@ -65,71 +66,84 @@ a { color: var(--accent); overflow-wrap: anywhere; }
 
 <section id="ko" lang="ko">
 <h1>Alice: Defense 개인정보 처리방침</h1>
-<p class="date">시행일: 2026년 12월 26일</p>
+<p class="date">시행일 2026년 12월 29일</p>
 <p>YongHyeseung(이하 "개발자")은 Alice: Defense(이하 "게임")를 제공하면서 아래와 같이 개인정보를 처리합니다.</p>
 
 <h2>1. 수집 항목과 저장 위치</h2>
-<p>게임은 Unity Analytics로 아래의 분석 정보를 수집합니다. 유럽경제지역(EEA), 영국, 스위스, 튀르키예, 대한민국, 중국에서 이용하는 경우, iOS 버전을 이용하는 경우, 국가를 확인할 수 없는 경우에는 이용자가 '플레이 데이터 수집'에 동의한 경우에만 수집합니다. 그 밖의 국가에서는 별도의 동의 창 없이 수집하며, 게임 설정의 '개인정보' 항목에서 언제든 수집을 끌 수 있습니다.</p>
+<p>이 방침의 시행일 기준으로 Steam과 스토어 심사를 통과한 모바일 버전은 플레이 분석에 <strong>Unity Analytics</strong>를 사용합니다. 일반 이용자를 대상으로 한 <strong>Google Analytics for Firebase(GA4)</strong> 수집은 아직 시작하지 않았습니다.</p>
+<p>이 방침에서 GA4에 관한 설명은 향후 GA4가 활성화된 모바일 버전에만 적용됩니다. 해당 버전은 기존 수집 거부 설정을 유지하며, Unity Analytics 수집을 허용했던 경우에도 그 선택을 GA4 동의로 옮기지 않습니다. 앱이 서버에 삭제 요청을 위한 정보를 등록한 뒤에만 GA4 수집을 시작합니다.</p>
+<p>iOS에서는 모든 국가에서 동의를 받습니다. Android와 Steam에서는 유럽경제지역(EEA), 영국, 스위스, 튀르키예, 대한민국, 중국에서 이용하거나 국가를 확인할 수 없을 때 ‘플레이 데이터 수집’에 동의한 경우에만 수집합니다. 그 밖의 지역에서는 별도 동의 창 없이 수집을 시작할 수 있습니다. 언제든 설정의 ‘개인정보’에서 끌 수 있습니다.</p>
 <p>국가는 동의 창을 표시할지 정하는 데에만 사용합니다. Steam 버전은 Steam이 제공하는 접속 국가를, Android 버전은 통신망·SIM 국가, 기기 지역, 시간대를 기기 안에서 확인하며, 확인한 국가 정보는 저장하거나 전송하지 않습니다.</p>
 <ul>
-<li>기기·앱 정보: 무작위로 생성된 설치 식별자, 기기 종류, 운영체제, 게임 버전, 언어 설정, IP 주소(국가·지역 수준의 대략적인 위치 추정에만 사용), iOS의 경우 IDFV</li>
-<li>플레이 기록: 게임 실행·종료 시각과 플레이 시간, 튜토리얼 진행 단계, 판 시작·종료(게임 모드, 챕터, 맵 난이도, 이어하기 여부, 결과, 도달 스테이지, 소요 시간, 누적 판 수), 스테이지별 기록(종류, 결과, 준비·전투 시간, 남은 토템 체력), 판이 끝나거나 게임을 나갈 때의 상태(보고 있던 화면, 준비·전투 단계, 남은 적 수, 영웅 수, 훈련 단계, 보유 골드, 자동 전투 사용 여부, 게임 배속), 그래픽 품질 설정과 평균 프레임 수, 주요 기능의 첫 사용 여부</li>
-<li>설치 경로(Android 버전): 게임을 처음 실행할 때 Google Play가 알려 주는 설치 경로 구분(Google 광고, Meta 광고, Play 자연 유입 등), 유입 출처·매체 이름, 설치 후 지난 날수. 광고 클릭 식별자는 수집하지 않습니다.</li>
+<li>설치 식별자(첫 실행 시 발급되는 식별자 또는 GA4 앱 인스턴스 ID), 기기 종류, 운영체제, 앱 버전, 언어 및 IP 주소로 추정한 대략적인 위치를 처리합니다. 이전 iOS 버전의 Unity Analytics는 IDFV도 처리할 수 있습니다. GA4에는 광고 저장, 광고용 사용자 데이터 및 맞춤 광고를 허용하지 않도록 설정합니다.</li>
+<li>플레이 기록에는 접속 시각과 플레이 시간, 튜토리얼 진행, 게임 모드, 챕터, 난이도, 판 수, 도달 스테이지, 결과와 소요 시간, 종료할 때의 화면과 전투 상태, 남은 적 수와 토템 체력, 영웅 수, 훈련 단계, 골드, 자동 전투와 배속, 그래픽 품질, 평균 프레임 수 및 기능 첫 사용 여부가 포함됩니다.</li>
+<li>Unity Analytics로는 스테이지별 준비·전투 시간과 영웅, 유물, 증강 및 선택 기록도 보낼 수 있습니다. GA4용 게임 이벤트에는 스테이지별 상세 로그나 장비와 선택 목록을 넣지 않습니다. 대신 전투 요약과 패배한 전투의 보스, 보상형 광고를 본 위치와 첫 구매 확인 여부 등을 기록합니다. GA4는 앱 실행, 광고 상호작용과 인앱 구매 정보(상품, 금액, 통화 등)를 자동으로 수집할 수도 있습니다.</li>
+<li>Android에서 게임이 직접 보내는 설치 경로 정보에는 Google Play의 설치 경로 분류와 설치 후 지난 일수가 포함됩니다. 이전 Unity 분석 버전은 유입 출처와 매체 이름도 보낼 수 있습니다. GA4용 게임 이벤트에는 원본 설치 경로 문자열과 광고 클릭 ID를 넣지 않습니다.</li>
+</ul>
+<p><strong>모바일 보상형 광고</strong>에는 Google AdMob과 Google의 동의 관리 도구(UMP)를 사용합니다. 입장이나 무료 보상을 위해 광고를 선택할 수 있습니다. 앱 실행 중 동의 상태를 확인하거나 광고를 미리 불러올 수 있어 시청 버튼을 누르기 전에도 정보가 처리될 수 있습니다.</p>
+<ul>
+<li>Google과 광고 제공업체는 IP 주소와 대략적인 위치, 기기·앱 정보, Android 광고 ID와 앱 세트 ID, 허용된 경우 iOS 광고 식별자(IDFA), 그 밖의 앱·기기·계정 관련 식별자, 동의 설정, 광고 노출·클릭·동영상 시청, 앱 실행, 오류와 성능 진단 정보를 처리할 수 있습니다. 실제 항목은 플랫폼과 권한, 동의 상태에 따라 달라집니다.</li>
+<li>게임은 광고 보상의 종류와 지급 여부, 횟수 및 시각을 관리합니다. 광고 제거를 구매하면 해당 보상을 광고 시청 없이 받습니다. Steam에는 보상형 광고가 없습니다.</li>
 </ul>
 <p>모바일(Android·iOS) 버전은 Meta의 앱 이벤트 SDK로 다음 정보를 Meta에 보냅니다. 위에서 동의가 필요하다고 안내한 국가에서 이용하는 경우, iOS 버전을 이용하는 경우, 국가를 확인할 수 없는 경우에는 이용자가 '광고 성과 측정'에 동의한 경우에만 보냅니다. 그 밖의 국가에서는 별도의 동의 창 없이 보내며, 게임 설정의 '개인정보' 항목에서 '광고 성과 측정'을 끄면 더 이상 보내지 않습니다. Steam 버전에는 이 기능이 없습니다.</p>
 <ul>
-<li>앱 이벤트: 앱 설치, 실행, 인앱 구매(상품, 금액, 통화)</li>
+<li>앱 설치와 실행, 튜토리얼 완료, 인앱 구매(상품, 금액, 통화) 등의 앱 이벤트를 보냅니다.</li>
 <li>광고 식별자: Android 광고 ID. iOS에서는 '앱 추적 허용'을 허락한 경우에만 IDFA</li>
 <li>기기·앱 정보: 기기 종류, 운영체제와 버전, 앱 버전, 언어·시간대, IP 주소 등 SDK가 이벤트와 함께 보내는 기술 정보</li>
 </ul>
-<p>모바일(Android·iOS) 버전은 이용자가 '이벤트와 할인 소식' 알림 수신에 동의한 경우에만 Google의 Firebase Cloud Messaging으로 다음 정보를 처리합니다. 동의하지 않으면 처리하지 않으며, Steam 버전에는 이 기능이 없습니다.</p>
+<p>모바일에서 ‘이벤트와 할인 소식’ 알림에 동의하면 Google의 Firebase Cloud Messaging을 통해 알림을 보냅니다. 알림 수신 설정은 분석 및 광고 설정과 별개입니다. Steam에는 이 기능이 없습니다.</p>
 <ul>
 <li>알림을 보내기 위한 앱 설치 식별자: Firebase 설치 ID와 등록 토큰(iOS는 Apple 푸시 토큰 포함)</li>
 <li>받을 알림의 언어와 야간 수신 동의 여부, 시험 발송 대상 구분을 위해 알아볼 수 없게 변환한 게임 계정 식별자</li>
 <li>기기·앱 정보: 기기 모델, 운영체제 버전, 언어, 시간대, 앱 버전과 접속 정보(IP 주소 등)</li>
 </ul>
 <p>출석 알림은 기기가 스스로 예약하며 서버로 정보를 보내지 않습니다.</p>
-<p>분석 정보와 별도로, 서버 기능을 이용할 때 Unity Gaming Services의 Authentication, Cloud Code, Cloud Save를 통해 다음 정보를 처리합니다. 분석 정보 수집을 끄더라도 계정 인증과 서버 기능에 필요한 데이터 처리는 별개입니다.</p>
+<p>계정과 서버 기능에는 Unity Gaming Services의 Authentication, Cloud Code, Cloud Save 및 Leaderboards를 사용합니다. 분석을 꺼도 로그인과 서비스 운영에 필요한 정보는 처리합니다.</p>
 <ul>
 <li>계정 정보: Unity Authentication Player ID와 인증·세션 정보. 외부 계정을 연결하지 않은 게스트 계정에도 서버 계정 식별자가 발급됩니다.</li>
-<li>Android에서 Google Play Games 연결을 이용하는 경우: Google Play Games 계정 식별자와 서버 인증 코드 등 연결·인증에 필요한 정보</li>
-<li>서버 게임 데이터: 재화, 보유 항목, 뽑기 결과와 관련 상태, 패스·VIP·출석 상태, 보상 수령 상태, 중복 처리를 방지하기 위한 요청 식별자·처리 결과와 관련 시각·진행 상태</li>
+<li>Android의 Google Play 게임즈 연결 시 계정 식별자와 서버 인증 코드를, iOS의 Game Center 연결 시 플레이어 식별자와 인증용 서명 등 인증 정보를 처리합니다. 모바일에서는 자동 로그인이나 자동 연결을 시도할 수 있습니다.</li>
+<li>모바일 구매 확인과 환불을 위해 게임 계정에서 변환한 식별자, Google Play 구매 토큰 또는 Apple 거래 ID, 주문과 상품 식별자, 구매·지급·환불 시각 및 처리 상태를 사용합니다.</li>
+<li>순위표 등록과 부정 이용 확인을 위해 Player ID, 표시 이름, 도전·무한 모드 기록과 심사 상태를 처리합니다. 등록된 표시 이름과 기록은 다른 이용자에게 보일 수 있습니다.</li>
+<li>서버에는 재화와 보유 항목, 뽑기 결과, 패스, VIP, 출석, 입장권, 우편, 보상 수령 상태와 중복 처리를 막기 위한 요청 식별자, 처리 결과 및 관련 시각을 저장합니다.</li>
 <li>모바일(Android·iOS) 버전의 게임 진행 백업: 기기에 저장되는 진행 데이터와 같은 내용(챕터별 최고 기록과 소요 시간, 도전·클리어·패배 횟수와 플레이 시간 등 플레이 기록, 튜토리얼 진행, 업적 진행, 콘텐츠 해금·진행 상태, 게임 안 표시 이름, 저장 순번)과 백업한 계정의 Player ID</li>
 <li>서비스 이용에 필요한 네트워크 정보: IP 주소 등 Unity 서비스가 처리하는 접속 정보</li>
 </ul>
-<p>게임 진행 및 설정 정보는 이용자의 기기에 저장됩니다. 계정과 연결된 서버 게임 데이터는 Cloud Code에서 처리하고 Cloud Save에 저장합니다. 모바일 버전은 앱을 다시 설치하거나 기기를 바꿨을 때 진행을 복원할 수 있도록 기기에 저장한 게임 진행 데이터를 계정과 연결된 Cloud Save에 백업하고, Steam 버전은 7항과 같이 Steam Cloud에 저장합니다. 백업은 네트워크에 연결된 동안 이루어지며, 여러 기기에서 플레이한 경우 더 최근에 저장된 진행 데이터를 사용합니다.</p>
+<p>게임 진행 및 설정 정보는 이용자의 기기에 저장됩니다. 계정과 연결된 서버 게임 데이터는 Cloud Code에서 처리하고 Cloud Save에 저장합니다. 모바일 버전은 앱을 다시 설치하거나 기기를 바꿨을 때 진행을 복원할 수 있도록 기기에 저장한 게임 진행 데이터를 계정과 연결된 Cloud Save에 백업하고, Steam 버전은 7항과 같이 Steam Cloud에 저장합니다. 백업에는 네트워크 연결이 필요합니다. 여러 모바일 기기에서 플레이하면 계정과 저장 순번 등을 비교해 복원할 진행 기록을 정합니다. 기록이 충돌하면 서버에 저장된 진행이 적용될 수 있습니다.</p>
 <p>Android 기기의 백업 기능을 켠 경우 기기에 저장된 게임 데이터가 Google 계정의 기기 백업에 포함될 수 있으며, 이 백업은 Google이 처리합니다.</p>
 <p>게임 계정 기능은 별도의 이름·이메일·전화번호 입력을 요구하지 않습니다. 다만 문의나 삭제 요청을 이메일로 보내면 회신 이메일 주소와 문의 내용, 계정 확인에 필요한 최소한의 정보를 처리합니다.</p>
 
 <h2>2. 이용 목적</h2>
 <ul>
-<li>분석 정보: 통계 형태로 분석하여 난이도 조정, 튜토리얼과 화면 개선, 오류 파악 등 게임 개선에 사용합니다. 광고나 맞춤형 마케팅에는 사용하지 않습니다. 다만 설치 경로 정보는 광고 경로별 이용 흐름을 통계로 비교해 광고 효율을 확인하는 데에도 사용합니다.</li>
+<li>플레이 분석 정보로 난이도와 튜토리얼, 화면을 개선하고 오류를 찾습니다. 설치 경로별 이용 통계로 광고 효과도 비교합니다.</li>
+<li>보상형 광고 정보는 광고 제공과 허용 범위 내 개인화, 광고 성과 및 오류 분석, 부정 이용 방지와 보상 지급에 사용합니다.</li>
 <li>광고 성과 측정 정보: 어떤 광고를 보고 게임을 설치했는지 측정하고 광고 효율을 확인하는 데 사용합니다. Meta는 이 정보를 Meta 광고의 측정과 최적화에 사용할 수 있습니다.</li>
 <li>알림 정보: 동의한 이용자에게 이벤트와 할인 소식을 보내고, 언어와 야간 수신 여부에 맞게 구분하는 데 사용합니다.</li>
-<li>계정·서버 게임 데이터: 게임 계정 인증과 외부 계정 연결, 재화·보유 항목 관리, 뽑기·보상·패스·VIP·출석 기능 제공, 중복 처리 방지와 게임 데이터의 일관성 확인에 사용합니다.</li>
-<li>게임 진행 백업: 앱 재설치나 기기 변경 때 진행을 복원하고, 여러 기기 중 가장 최근 진행을 고르는 데 사용합니다.</li>
+<li>계정과 서버 기록은 인증과 계정 연결, 재화·상품 관리, 결제와 환불 검증, 순위표와 게임 기능 제공, 부정 이용과 중복 지급 방지에 사용합니다.</li>
+<li>게임 진행 백업은 앱 재설치나 기기 변경 시 진행을 복원하고 여러 기기 간에 진행을 동기화하는 데 사용합니다.</li>
 <li>문의 정보: 문의 응대, 계정 확인, 열람·정정·삭제 요청 처리와 결과 안내에 사용합니다.</li>
 </ul>
 
 <h2>3. 처리 위탁 및 국외 이전</h2>
 <ul>
-<li>수탁자: Unity Technologies (Unity Gaming Services – Analytics, Authentication, Cloud Code, Cloud Save)</li>
+<li>Unity Technologies가 Unity Gaming Services의 Analytics, Authentication, Cloud Code, Cloud Save 및 Leaderboards를 제공합니다.</li>
 <li>이전 국가: Unity가 운영하는 서버 소재 국가(미국 등)</li>
-<li>이전 항목: 각 기능에 필요한 1항의 분석 정보, 계정·인증 정보, 서버 게임 데이터, 게임 진행 백업과 접속 정보</li>
+<li>각 기능에 필요한 분석 정보, 계정·인증 및 접속 정보, 게임 진행 백업, 결제 검증과 순위표를 포함한 서버 게임 정보를 처리합니다. GA4 사용 버전에서는 4항에 설명한 삭제 요청 등록과 확인을 위해 앱 인스턴스 ID와 무작위 확인값도 처리합니다.</li>
 <li>이전 시기와 방법: 해당 기능 이용 중 네트워크를 통해 전송(HTTPS 암호화)</li>
-<li>보유·삭제: 분석 정보와 계정·서버 게임 데이터를 구분하여 4항에 안내합니다.</li>
+<li>분석 정보와 서버 게임 데이터의 보유 및 삭제 기준은 4항에 안내합니다.</li>
 <li>Unity 개인정보 처리방침: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">https://unity.com/legal/game-player-and-app-user-privacy-policy</a></li>
 </ul>
-<p>Google Play Games 연결을 이용하는 경우 Google 서비스의 정보 처리는 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>도 적용됩니다.</p>
+<p><strong>Google LLC</strong>는 모바일 GA4 분석 및 AdMob 보상형 광고와 동의 관리 기능을 제공합니다. 기능을 초기화하거나 사용할 때, 분석 정보 삭제를 요청할 때 해당 기능에 필요한 1항의 정보를 암호화된 네트워크 연결로 Google이 운영하는 서버(미국 등)에 전송합니다. 분석 정보 및 광고 정보의 보유 기준은 4항에 안내합니다.</p>
+<p>광고 제공업체는 동의와 적용되는 설정에 따라 광고를 제공하고 측정합니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google이 앱에서 정보를 사용하는 방법</a>에서 확인하세요.</p>
+<p>플랫폼 로그인, 결제와 환불 확인 과정에서 필요한 인증·거래 정보를 Google 또는 Apple과 주고받습니다. 각 플랫폼의 정보 처리는 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>과 <a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보 처리방침</a>에서 확인하세요.</p>
 <p>모바일 버전에서 '광고 성과 측정'에 동의했거나, 동의 창이 표시되지 않는 국가에서 '광고 성과 측정'이 켜져 있는 경우 다음과 같이 Meta에 정보를 제공합니다. Meta를 비롯한 제3자는 게임과 다른 앱에서 정보를 수집해 광고 측정과 맞춤 광고에 사용할 수 있습니다.</p>
 <ul>
 <li>제공받는 자: Meta Platforms, Inc. 및 Meta Platforms Ireland Limited</li>
-<li>목적: 광고를 통한 설치·구매 측정과 Meta 광고의 측정·최적화</li>
+<li>앱 설치, 튜토리얼 완료와 구매를 바탕으로 Meta 광고 성과를 측정하고 광고를 최적화합니다.</li>
 <li>항목: 1항의 광고 성과 측정 정보(앱 이벤트, 광고 식별자, 기기·앱 정보)</li>
 <li>이전 국가: Meta가 운영하는 서버 소재 국가(미국 등)</li>
-<li>이전 시기와 방법: 동의 후 앱을 이용하는 동안 네트워크를 통해 전송(HTTPS 암호화)</li>
+<li>광고 성과 측정이 켜져 있을 때 앱 이용 중 HTTPS로 암호화하여 전송합니다.</li>
 <li>보유 기간: Meta의 개인정보처리방침에 따름</li>
-<li>동의를 거부할 수 있으며, 거부해도 게임 이용에는 제한이 없습니다.</li>
+<li>광고 성과 측정을 거부해도 게임을 이용할 수 있습니다. 보상형 광고를 보려면 광고가 제공될 수 있는 상태여야 합니다.</li>
 <li>Meta 개인정보처리방침: <a href="https://www.facebook.com/privacy/policy/">https://www.facebook.com/privacy/policy/</a></li>
 </ul>
 
@@ -143,21 +157,36 @@ a { color: var(--accent); overflow-wrap: anywhere; }
 <li>Firebase 개인정보 보호 안내: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
 </ul>
 <h2>4. 보유 및 파기</h2>
-<p>Unity Analytics로 수집된 분석 정보는 기존 안내와 같이 수집일로부터 13개월 동안 보관한 뒤 자동으로 삭제됩니다. 이용자가 분석 정보 수집 동의를 철회하거나 설정에서 수집을 끄면 수집을 중단하고, 서비스 연결이 준비되면 저장된 분석 정보의 삭제를 Unity에 요청합니다.</p>
+<p>Unity Analytics 분석 정보는 수집일로부터 13개월 동안 보관합니다. GA4에서는 <strong>이벤트 데이터는 2개월, 사용자 데이터는 14개월</strong>로 설정했습니다. 새 활동이 발생하면 사용자 식별자의 보관 기간은 그때부터 14개월로 다시 계산합니다. 이벤트 보관 기간은 늘어나지 않습니다. 기간이 지난 정보는 매월 자동 삭제하며 일반 집계 보고서에는 이 기간이 적용되지 않습니다. <a href="https://support.google.com/analytics/answer/7667196?hl=ko">Google의 데이터 보관 안내</a>에서 자세히 확인할 수 있습니다.</p>
+<p>AdMob 광고 정보의 보유 기간은 항목과 목적별로 다릅니다. <a href="https://policies.google.com/technologies/retention?hl=ko">Google의 보관 기준</a>과 해당 광고 제공업체의 정책을 적용합니다. GA4 수집을 꺼도 광고 제공 과정의 정보 처리는 별도로 이루어집니다.</p>
 <p>Meta에 보낸 광고 성과 측정 정보는 Meta가 Meta 개인정보처리방침에 따라 보관합니다. 동의를 철회하거나 설정에서 끄면 이후의 전송을 중단합니다.</p>
-<p>Unity Authentication 계정과 Cloud Save 서버 게임 데이터는 분석 정보와 별도로 관리·삭제됩니다. 분석 정보 수집 동의 철회나 분석 데이터 삭제 요청만으로 게임 계정과 서버 게임 데이터 전체가 삭제되는 것은 아닙니다.</p>
-<p>삭제 대상은 게임 계정과 연결된 서버 저장 데이터(재화, 보유 항목, 뽑기·패스·VIP·출석 상태, 모바일 버전의 게임 진행 백업 등), 관련 개인정보 및 연결된 분석 데이터입니다. 삭제된 계정과 게임 데이터는 복구할 수 없습니다. Google 계정 자체는 삭제되지 않습니다.</p>
-<p>계정 삭제는 서버에 저장된 데이터를 지우며, 이용자의 기기에 저장된 게임 진행 데이터는 지우지 않습니다. 계정을 삭제한 뒤에도 게임을 계속 이용하면 새 게스트 계정이 만들어지고, 기기에 남은 진행 데이터가 새 계정에 다시 백업됩니다. 기기의 진행 데이터까지 지우려면 기기 설정에서 앱 데이터를 삭제하거나 앱을 삭제해 주세요. Steam Cloud에 저장된 진행 데이터는 Valve가 관리하며 게임 계정 삭제로 함께 지워지지 않습니다.</p>
-<p>삭제 요청을 받으면 본인 확인 등 필요한 절차를 거쳐 지체 없이 처리하며, 요청일로부터 10일 이내에 처리 결과를 안내합니다. 법령상 보관이 필요한 정보는 해당 법령에서 정한 기간 동안 보관하고, 그 항목과 근거를 안내합니다.</p>
-<p>계정을 삭제해도, 같은 Steam 계정에 첫 구매 한정 상품이 다시 지급되는 부정 이용을 막기 위해 Steam 계정 식별자를 알아볼 수 없게 변환한 값과 이미 지급한 첫 구매 상품의 아이템 ID, 기록 시각을 삭제일로부터 5년간 별도 보관한 뒤 파기합니다.</p>
+<p>게임 계정을 삭제하면 Unity Authentication 계정과 해당 계정의 Cloud Save 데이터가 삭제됩니다. 모바일 진행 백업, 재화와 보유 항목, 구매로 받은 계정 혜택, 뽑기 기록, 패스, VIP, 출석 및 개인 우편 등이 포함됩니다. <strong>삭제한 계정과 진행 상황은 복구할 수 없습니다.</strong> 계정 삭제로 구매가 자동 환불되지는 않습니다.</p>
+<p><strong>모바일 앱에서 삭제한 경우</strong> 서버 삭제 후 이 기기에 저장된 게임 진행 파일도 지우려고 시도합니다. 이어서 게스트로 다시 시작하도록 안내합니다. 기기 파일 삭제에 실패할 수 있으며 다른 기기와 운영체제 백업에는 사본이 남을 수 있습니다.</p>
+<p><strong>이메일로 요청한 경우</strong> 기기 파일은 원격으로 지울 수 없습니다. 삭제 결과를 받은 뒤 기기에 남은 진행 파일도 지우려면 Android에서는 앱 데이터를 지우거나 앱을 삭제하세요. iOS에서는 ‘앱 삭제’를 선택하세요. ‘앱 정리하기’를 선택하면 기기에 파일이 남습니다. 다른 기기에 사본이 있다면 기기별로 확인하세요.</p>
+<p>Google, Apple, Steam 계정 자체와 각 스토어의 거래 내역은 게임 계정 삭제 대상에 포함되지 않습니다. PC 저장 파일, Steam Cloud와 Steam 통계 및 Steam 순위표 기록도 별도로 관리됩니다.</p>
+<p>게임에서 계정을 삭제하거나 <strong>설정 &gt; 개인정보 &gt; 플레이 데이터 수집</strong>을 끄면 해당 설치본의 분석 수집이 중단되고, 확인 가능한 분석 식별자로 삭제를 요청합니다. 계정을 유지한 채 분석 수집만 끌 수도 있습니다.</p>
+<p>Steam과 모바일에서 Unity Analytics로 수집한 정보는 Unity에 삭제를 요청합니다.</p>
+<h3>GA4를 사용하는 모바일 버전에만 적용되는 절차</h3>
+<p>2026년 12월 29일 기준으로 일반 이용자를 대상으로 한 GA4 수집은 아직 시작하지 않았습니다. 향후 GA4를 사용하는 버전에서도 기존 Unity 분석 정보에 대한 삭제 요청은 유지됩니다.</p>
+<p>GA4 수집을 시작하기 전에 앱은 삭제 요청을 확인하는 데 쓸 앱 인스턴스 ID와 무작위 확인값을 기기에 저장하고 Unity 게임 서버에 등록합니다. 서버는 두 값을 각각 일방향으로 변환한 값과 등록 상태를 보관합니다.</p>
+<p>수집을 철회하거나 앱에서 계정을 삭제하면 기기의 GA4 분석 데이터를 초기화하고 서버에 삭제를 요청합니다. 서버는 등록된 확인값을 대조한 뒤 Google에 앱 인스턴스 ID를 보내 분석 정보 삭제를 요청합니다. Google이 요청을 접수하면 서버는 등록 기록을 삭제하고, 앱은 처리 결과를 받은 뒤 기기에서 대기 중인 요청을 지웁니다.</p>
+<p>전송에 실패하면 다음에 앱을 실행하거나 앱으로 돌아올 때 기기에 남아 있는 요청을 다시 보냅니다. 앱 데이터를 지우거나 앱을 삭제하면 대기 중인 요청과 식별자가 사라질 수 있습니다. 외부 서비스가 실제로 삭제를 마치는 시점은 요청 시점과 다를 수 있습니다. Player ID와 GA4 앱 인스턴스 ID는 서로 달라 이메일만으로는 개별 설치본의 분석 기록을 찾기 어려울 수 있습니다. 다른 기기나 이미 지운 앱에 대한 요청도 이메일로 문의해 주세요.</p>
+<h3>계정 삭제 후 별도로 관리하는 기록</h3>
+<ul>
+<li>게임 내 순위표에서는 해당 계정의 이름과 기록을 숨기고 심사 대기 건을 삭제합니다. 순위표 원본에는 표시 이름과 점수가 남을 수 있고, 다시 노출되지 않도록 Player ID와 처리 시각, 사유를 별도로 기록합니다.</li>
+<li>모바일 결제 검증 기록에서 현재 소유 계정의 연결을 해제합니다. 중복 지급 방지와 환불 처리를 위해 상품, 주문·거래 식별자, 처리 상태, 결제·취소 시각 및 계정 간 상품 이전 기록이 남을 수 있습니다. 검증 기록의 만료일은 구매일로부터 5년 뒤로 설정합니다. 구매 기록 없이 취소만 등록된 경우에는 취소일을 기준으로 합니다.</li>
+<li>Steam 첫 구매 한정 상품을 지급받은 경우에는 중복 지급을 막기 위해 일방향으로 변환한 Steam ID, 지급한 상품의 아이템 ID와 기록 시각을 삭제일로부터 5년간 별도로 보관합니다.</li>
+</ul>
+<p>삭제 요청은 본인 확인 등 필요한 절차를 거쳐 지체 없이 처리하고, 요청일로부터 10일 이내에 처리 결과를 안내합니다. 법령에 따라 보관할 정보가 있으면 해당 항목과 근거를 안내하고 법령이 정한 기간 동안 보관합니다.</p>
 
 <h2>5. 이용자의 권리와 계정 삭제 요청</h2>
-<p>게임 설정의 '개인정보' 항목에서 '플레이 데이터 수집'을 끄면 언제든 분석 정보 수집 동의를 철회하거나 수집을 거부할 수 있습니다. 수집이 켜진 상태에서 끄면 분석 데이터 삭제도 요청됩니다. 서비스가 준비되지 않은 경우 삭제 요청은 준비된 뒤 전송됩니다.</p>
-<p>모바일 버전에서는 설정의 '개인정보' 항목에서 '광고 성과 측정'을 끄면 언제든 동의를 철회하거나 전송을 거부할 수 있습니다. 여러 회사의 맞춤 광고는 <a href="https://www.aboutads.info/choices">https://www.aboutads.info/choices</a>에서도 거부할 수 있습니다. iOS에서는 기기 설정의 '개인정보 보호 및 보안 &gt; 추적'에서도 추적 허용을 끌 수 있고, Android에서는 기기 설정에서 광고 ID를 삭제하거나 재설정할 수 있습니다.</p>
+<p>분석 정보만 삭제하려면 ‘플레이 데이터 수집’을 끄고 확인하세요. 분석 정보 삭제를 요청해도 게임 계정과 진행 상황은 유지됩니다. 다른 기기에서도 수집을 중단하려면 각 기기에서 설정을 확인하세요.</p>
+<p>모바일에서 ‘광고 성과 측정’을 끄면 Meta로 보내는 광고 성과 측정 이벤트를 중단하고, 이후 새로 요청하는 AdMob 광고에 개인 맞춤 광고를 사용하지 않도록 설정합니다. 광고를 미리 받아 둔 경우 변경 전에 받은 광고가 표시될 수 있습니다. 광고 제공과 오류 진단, 부정 이용 방지 등에 필요한 처리는 계속될 수 있습니다.</p>
+<p>Google이 추가 선택지를 제공하는 경우 <strong>설정 &gt; 개인정보 &gt; 광고 개인정보 설정</strong>에서 선택을 바꿀 수 있습니다. iOS에서는 기기 설정의 ‘개인정보 보호 및 보안 &gt; 추적’에서 추적 권한을 관리할 수 있고 Android에서는 광고 ID를 삭제하거나 재설정할 수 있습니다.</p>
 <p>이벤트와 할인 소식 알림은 받은 알림의 '수신거부' 버튼이나 게임 설정의 알림 항목에서 언제든지 무료로 거부할 수 있습니다.</p>
-<p>계정과 관련 데이터 삭제를 원하시면 <a href="mailto:dyddyddnr@naver.com?subject=Alice%3A%20Defense%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">dyddyddnr@naver.com</a>으로 이메일을 보내 주세요. 제목은 ‘Alice: Defense 계정 삭제 요청’으로 하고, 이용 플랫폼·로그인 방식·알고 있는 경우 Player ID를 적어 주세요. Player ID를 모르거나 앱을 삭제한 경우에도 이메일로 문의할 수 있습니다. 계정 확인에 필요한 최소한의 추가 정보는 개별 안내합니다. 비밀번호·인증번호·로그인 토큰·신분증은 보내지 마세요.</p>
-<p>전체 안내: <a href="account-deletion.html">Alice: Defense 계정 및 데이터 삭제 요청</a></p>
-<p>그 밖의 열람·정정 요청은 아래 연락처로 보내 주세요.</p>
+<p>게스트를 포함해 게임에서 <strong>설정 &gt; 개인정보 &gt; 계정 삭제</strong>를 누르고 두 번 확인하면 삭제가 시작됩니다. 앱이 없어도 <a href="mailto:dyddyddnr@naver.com?subject=Alice%3A%20Defense%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">dyddyddnr@naver.com</a>으로 계정 삭제를 요청할 수 있습니다. 비밀번호, 인증번호, 로그인 토큰과 신분증은 보내지 마세요.</p>
+<p><a href="account-deletion.html#ko">계정 및 데이터 삭제 절차와 기기별 안내 보기</a></p>
+<p>열람, 정정, 삭제, 처리 정지 등 다른 요청도 8항의 연락처로 보내 주세요.</p>
 
 <h2>6. 아동</h2>
 <p>만 14세 미만 이용자는 법정대리인의 동의를 받은 경우에만 플레이 데이터 수집과 광고 성과 측정에 동의할 수 있습니다. 동의 창이 표시되지 않는 국가에서는 법정대리인이 게임 설정에서 플레이 데이터 수집과 광고 성과 측정을 끌 수 있습니다.</p>
@@ -174,76 +203,90 @@ a { color: var(--accent); overflow-wrap: anywhere; }
 </ul>
 
 <h2>9. 변경</h2>
+<p>2026년 12월 29일에 모바일 플레이 분석과 보상형 광고, 게임 진행 백업, 계정 삭제 시 삭제되거나 별도로 보관되는 정보에 관한 설명을 보완했습니다.</p>
 <p>이 방침이 바뀌면 게임 내 공지 또는 이 페이지를 통해 알립니다.</p>
 </section>
 
 <section id="en" lang="en">
 <h1>Alice: Defense Privacy Policy</h1>
-<p class="date">Effective date: December 26, 2026</p>
+<p class="date">Effective December 29, 2026</p>
 <p>YongHyeseung ("we") processes personal information as described below when providing Alice: Defense (the "Game").</p>
 
 <h2>1. Data we process and where it is stored</h2>
-<p>The Game collects the analytics data listed below through Unity Analytics. If you play in the European Economic Area (EEA), the United Kingdom, Switzerland, Türkiye, the Republic of Korea, or China, if you use the iOS version, or if we cannot determine your country, we collect it only if you agree to "Gameplay Data Collection." In other countries we collect it without a separate consent prompt, and you can turn it off at any time under "Privacy" in the Game's Settings.</p>
+<p>As of the effective date of this policy, the Steam version and the mobile versions approved by the app stores use <strong>Unity Analytics</strong> for gameplay analytics. We have not yet enabled <strong>Google Analytics for Firebase (GA4)</strong> collection for the public.</p>
+<p>The GA4 provisions in this policy apply only to future mobile versions with GA4 enabled. These versions honor a previous opt-out. A previous opt-in to Unity Analytics does not transfer to GA4. GA4 collection can begin only after the app registers the information needed to request deletion with our server.</p>
+<p>On iOS we ask for consent in all countries. On Android and Steam, we collect analytics only with your consent in the European Economic Area (EEA), the United Kingdom, Switzerland, Türkiye, the Republic of Korea and China, or if we cannot determine your country. Elsewhere collection may start without a separate prompt. You can turn off Gameplay Data Collection at any time under Privacy in Settings.</p>
 <p>We use your country only to decide whether to show the consent prompt. The Steam version uses the connection country provided by Steam. The Android version checks the network and SIM country, device region, and time zone on the device. We do not store or send the country information we check.</p>
 <ul>
-<li>Device and app information: a randomly generated installation ID, device model, operating system, game version, language setting, IP address (used only to estimate an approximate country or region), and IDFV on iOS</li>
-<li>Gameplay records: session start and end times and play time, tutorial progress, run start and end (game mode, chapter, map difficulty, whether the run was resumed, result, stage reached, duration, number of runs played), per-stage records (type, result, preparation and battle time, remaining totem health), status when a run ends or you leave the Game (current screen, preparation or battle phase, enemies remaining, number of heroes, training level, gold held, auto-battle use, game speed), graphics quality setting and average frame rate, and first use of main features</li>
-<li>Install source (Android version): when the Game is first launched, the install source category reported by Google Play (Google ads, Meta ads, organic Google Play installs, and so on), the referring source and medium names, and the number of days since installation. We do not collect ad click identifiers.</li>
+<li>We process an installation identifier (such as the GA4 app instance ID), device model, operating system, app version, language and approximate location derived from the IP address. Earlier iOS versions using Unity Analytics may also process the IDFV. We disable ad storage, use of user data for advertising and ad personalization in GA4.</li>
+<li>Gameplay records include session times, time played, tutorial progress, game mode, chapter, difficulty, number of runs, stage reached, results and duration, screen and battle state at exit, enemies remaining, totem health, hero count, training level, gold, auto-battle and speed settings, graphics quality, average frame rate and first use of features.</li>
+<li>Unity Analytics may also receive preparation and battle times by stage, hero lineups, relics, augments and choices. Our GA4 game events summarize battles, including the boss involved in a defeat, and record events such as watching a rewarded ad at a particular point in the Game or confirming a first purchase. We omit detailed stage logs and lists of equipment and choices from these events. GA4 may also collect app launches, ad interactions and in-app purchases (such as item, amount and currency) automatically.</li>
+<li>On Android the Game reports the Google Play install source category and days since installation. Earlier versions using Unity Analytics may also report source and medium names. We exclude the raw install referrer and ad click IDs from our custom GA4 events.</li>
+</ul>
+<p><strong>Rewarded ads on mobile</strong> use Google AdMob and Google’s User Messaging Platform (UMP) for privacy choices. You can choose to watch ads for entry or free rewards. The app may check your preferences and preload ads before you select an ad.</p>
+<ul>
+<li>Google and ad providers may process your IP address and approximate location, device and app information, Android advertising and app set IDs, the iOS advertising identifier (IDFA) if permitted, other app, device or account identifiers, consent settings, ad impressions, taps, video views, app launches, errors and performance diagnostics. The exact data depends on platform, permissions and consent.</li>
+<li>The Game keeps track of ad reward type, delivery, count and time. If you purchase ad removal, you receive these rewards without watching ads. Steam does not offer rewarded ads.</li>
 </ul>
 <p>The mobile (Android and iOS) version sends the following data to Meta through Meta's app events SDK. If you play in a country listed above as requiring consent, if you use the iOS version, or if we cannot determine your country, we send it only if you agree to "Ad Measurement." In other countries we send it without a separate consent prompt, and sending stops if you turn off "Ad Measurement" under "Privacy" in the Game's Settings. The Steam version does not have this feature.</p>
 <ul>
-<li>App events: app installs, launches, and in-app purchases (item, amount, and currency)</li>
+<li>We send app events such as installs, launches, tutorial completion and in-app purchases (item, amount and currency).</li>
 <li>Advertising identifiers: the Android advertising ID, and on iOS the IDFA only if you allow app tracking</li>
 <li>Device and app information: device model, operating system and version, app version, language and time zone, IP address, and other technical information the SDK sends with events</li>
 </ul>
-<p>Only if you agree to receive event and sale news, the mobile (Android and iOS) version processes the following through Google's Firebase Cloud Messaging. Nothing is processed if you do not agree, and the Steam version does not have this feature.</p>
+<p>If you opt in to event and sale news on mobile, we send notifications through Google’s Firebase Cloud Messaging. Notification choices are separate from analytics and ad settings. Steam does not offer this feature.</p>
 <ul>
 <li>App installation identifiers used to deliver notifications: the Firebase installation ID and registration token (including the Apple push token on iOS)</li>
 <li>Your notification language, whether you agreed to night-time delivery, and an irreversibly converted game account identifier used only to target test notifications</li>
 <li>Device and app information: device model, OS version, language, time zone, app version, and connection information such as IP address</li>
 </ul>
 <p>Attendance reminders are scheduled by your device itself and send no information to a server.</p>
-<p>Separately from analytics, server features process the following data through Unity Gaming Services Authentication, Cloud Code, and Cloud Save. Turning off analytics collection is separate from the data processing needed for account authentication and server features.</p>
+<p>Account and server features use Unity Gaming Services Authentication, Cloud Code, Cloud Save and Leaderboards. Turning off analytics leaves the processing needed for authentication and these services in place.</p>
 <ul>
 <li>Account information: the Unity Authentication Player ID and authentication and session information. Guest accounts without an external account connection also receive a server account identifier.</li>
-<li>If you use Google Play Games linking on Android: the Google Play Games account identifier, server authentication code, and other information needed for linking and authentication</li>
-<li>Server game data: currencies, owned items, draw results and related state, pass, VIP and attendance state, reward claim state, and request identifiers, processing results, and related timing and progress state used to prevent duplicate processing</li>
+<li>For Google Play Games on Android, we process the account identifier and server authentication code. For Game Center on iOS, we process the player identifier and authentication details such as a signature. On mobile, the Game may attempt automatic sign-in or linking.</li>
+<li>To verify mobile purchases and refunds, we use an identifier derived from the game account, a Google Play purchase token or Apple transaction ID, order and product identifiers, timestamps for purchases, grants and refunds, and processing status.</li>
+<li>We process Player IDs, display names, Challenge and Endless mode results and review status for rankings and abuse prevention. Other players may see your display name and results on leaderboards.</li>
+<li>Server records include currencies, items, draw results, passes, VIP status, attendance, entry tickets, in-game mail, reward claims, request identifiers, outcomes and timestamps to prevent duplicate processing.</li>
 <li>Game progress backup in the mobile (Android and iOS) version: the same content as the progress data stored on your device (best records and durations per chapter, gameplay records such as attempts, clears, defeats and play time, tutorial progress, achievement progress, content unlock and progress state, in-game display name, and a save sequence number), together with the Player ID of the account that made the backup</li>
 <li>Network information needed to use the services: connection information such as IP addresses processed by Unity services</li>
 </ul>
-<p>Game progress and settings are stored on your device. Server game data associated with an account is processed by Cloud Code and stored in Cloud Save. So that progress can be restored after reinstalling the app or changing devices, the mobile version backs up the game progress data stored on your device to Cloud Save under your account, and the Steam version stores it in Steam Cloud as described in Section 7. Backups happen while you are connected to the network, and if you play on more than one device, the most recently saved progress is used.</p>
+<p>Game progress and settings are stored on your device. Server game data associated with an account is processed by Cloud Code and stored in Cloud Save. So that progress can be restored after reinstalling the app or changing devices, the mobile version backs up the game progress data stored on your device to Cloud Save under your account, and the Steam version stores it in Steam Cloud as described in Section 7. Backups require a network connection. If you play on multiple mobile devices, we use your account and save sequence number to decide which progress to restore. If saves conflict, the server copy may take priority.</p>
 <p>If backup is turned on for your Android device, game data stored on the device may be included in your Google Account's device backup, which is handled by Google.</p>
 <p>The game account features do not require you to separately enter a name, email address, or phone number. If you email an inquiry or deletion request, we process your reply email address, the contents of your request, and the minimum information needed to verify the account.</p>
 
 <h2>2. How we use data</h2>
 <ul>
-<li>Analytics data: analyzed in aggregate to improve the Game, such as adjusting difficulty, improving the tutorial and screens, and finding errors. We do not use it for advertising or targeted marketing. Install source data is also used to compare, in aggregate, how players from each install source use the Game so that we can check ad effectiveness.</li>
+<li>We use gameplay analytics to adjust difficulty, improve the tutorial and screens, and identify errors. We compare aggregate statistics across install sources to measure ad effectiveness.</li>
+<li>We use rewarded ad data to serve ads, personalize them where permitted, measure performance, diagnose errors, prevent abuse and deliver rewards.</li>
 <li>Ad measurement data: to measure which ads led to installs and check ad performance. Meta may use this data to measure and optimize Meta ads.</li>
 <li>Notification data: to send event and sale news to players who agreed, by language and night-time preference.</li>
-<li>Account and server game data: to authenticate game accounts and link external accounts, manage currencies and owned items, provide draw, reward, pass, VIP and attendance features, prevent duplicate processing, and check game data consistency.</li>
-<li>Game progress backup: to restore your progress after reinstalling the app or changing devices, and to pick the most recent progress across devices.</li>
+<li>We use account and server records for authentication and account linking, item and currency management, purchase and refund checks, leaderboards, game features and prevention of abuse and duplicate grants.</li>
+<li>We use progress backups to restore your progress after you reinstall the app or change devices and to sync progress across devices.</li>
 <li>Inquiry information: to respond to inquiries, verify accounts, handle access, correction and deletion requests, and communicate the outcome.</li>
 </ul>
 
 <h2>3. Service provider and international transfer</h2>
 <ul>
-<li>Provider: Unity Technologies (Unity Gaming Services – Analytics, Authentication, Cloud Code, Cloud Save)</li>
+<li>Unity Technologies provides Unity Gaming Services Analytics, Authentication, Cloud Code, Cloud Save and Leaderboards.</li>
 <li>Countries: where Unity operates its servers (including the United States)</li>
-<li>Data: the analytics data, account and authentication information, server game data, game progress backup, and connection information listed in Section 1, as needed for each feature</li>
+<li>We transfer the information needed for each feature, including analytics, account, authentication and connection data, progress backups and server records such as purchase verification and leaderboard data. Versions with GA4 also send an app instance ID and a random value to register and verify deletion requests as explained in Section 4.</li>
 <li>When and how: sent over the network when the relevant features are used (encrypted with HTTPS)</li>
-<li>Retention and deletion: analytics data is distinguished from account and server game data in Section 4.</li>
+<li>Section 4 explains retention and deletion for analytics, account and server data.</li>
 <li>Unity's privacy policy: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">https://unity.com/legal/game-player-and-app-user-privacy-policy</a></li>
 </ul>
-<p>If you use Google Play Games linking, Google's processing of information for its services is also covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p><strong>Google LLC</strong> provides mobile GA4 analytics, AdMob rewarded ads and consent management. When these features initialize or run, or when we request analytics deletion, the data listed for the relevant feature in Section 1 travels over encrypted network connections to Google servers in countries including the United States. Section 4 explains retention for analytics and ads.</p>
+<p>Ad providers serve and measure ads based on your consent and applicable settings. Learn more about <a href="https://policies.google.com/technologies/partner-sites?hl=en">how Google uses information from apps</a>.</p>
+<p>We exchange authentication and transaction details with Google or Apple as needed for platform sign-in, payment and refund verification. See the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> and <a href="https://www.apple.com/legal/privacy/en-ww/">Apple Privacy Policy</a> for each platform’s practices.</p>
 <p>If you agree to "Ad Measurement" in the mobile version, or if it is on in a country where the consent prompt is not shown, we provide data to Meta as follows. Third parties, including Meta, may collect data from the Game and other apps and use it for ad measurement and targeted ads.</p>
 <ul>
 <li>Recipient: Meta Platforms, Inc. and Meta Platforms Ireland Limited</li>
-<li>Purpose: measuring installs and purchases from ads, and measuring and optimizing Meta ads</li>
+<li>We use installs, tutorial completions and purchases to measure and optimize Meta ads.</li>
 <li>Data: the ad measurement data in Section 1 (app events, advertising identifiers, and device and app information)</li>
 <li>Countries: where Meta operates its servers (including the United States)</li>
-<li>When and how: sent over the network while you use the app after agreeing (encrypted with HTTPS)</li>
+<li>We send information over HTTPS while you use the app with Ad Measurement enabled.</li>
 <li>Retention: as set out in Meta's privacy policy</li>
-<li>You may decline, and declining does not limit the Game in any way.</li>
+<li>You can play if you decline ad measurement. Rewarded ads require ad availability.</li>
 <li>Meta's privacy policy: <a href="https://www.facebook.com/privacy/policy/">https://www.facebook.com/privacy/policy/</a></li>
 </ul>
 
@@ -257,21 +300,36 @@ a { color: var(--accent); overflow-wrap: anywhere; }
 <li>Firebase privacy information: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
 </ul>
 <h2>4. Retention and deletion</h2>
-<p>As previously stated, analytics data collected through Unity Analytics is kept for 13 months after collection and then deleted automatically. If you withdraw analytics consent or turn collection off in Settings, collection stops and we request deletion of the stored analytics data from Unity once the service connection is ready.</p>
+<p>Unity Analytics data is kept for 13 months from collection. We set GA4 retention to <strong>2 months for event data and 14 months for user data</strong>. New activity restarts the 14-month period for the user identifier only. Event retention stays the same. Google automatically deletes expired data each month. These periods do not apply to standard aggregated reports. See <a href="https://support.google.com/analytics/answer/7667196?hl=en">Google’s data retention guidance</a>.</p>
+<p>AdMob retention varies by data type and purpose under <a href="https://policies.google.com/technologies/retention?hl=en">Google’s retention policy</a> and the relevant ad provider’s policies. Turning off GA4 does not stop data processing for ad delivery.</p>
 <p>Ad measurement data sent to Meta is retained by Meta under Meta's privacy policy. If you withdraw consent or turn it off in Settings, we stop sending further data.</p>
-<p>Unity Authentication accounts and Cloud Save server game data are managed and deleted separately from analytics data. Withdrawing analytics consent or requesting analytics data deletion does not by itself delete the game account and all server game data.</p>
-<p>Deletion covers the game account and its associated server-stored data (including currencies, owned items, draw, pass, VIP, and attendance state, and the game progress backup in the mobile version), related personal information, and linked analytics data. Deleted accounts and game data cannot be recovered. Your Google account itself will not be deleted.</p>
-<p>Account deletion removes server-stored data and does not remove the game progress data stored on your device. If you keep playing after deleting your account, a new guest account is created and the progress data remaining on your device is backed up to the new account. To also remove the progress data on your device, clear the app's data in your device settings or uninstall the app. Progress data stored in Steam Cloud is managed by Valve and is not removed when the game account is deleted.</p>
-<p>After receiving a deletion request, we will process it without delay following the necessary steps, including identity verification, and inform you of the outcome within 10 days of the request date. Information that must be retained by law will be kept for the period required by the applicable law, and we will explain which information is retained and the legal basis.</p>
-<p>Even after you delete your account, to prevent abuse in which first-purchase-only items are granted again to the same Steam account, we keep a one-way transformed value of your Steam account identifier, the item IDs of first-purchase items already granted, and the time of recording separately for 5 years from the deletion date, and then destroy them.</p>
+<p>Deleting your game account removes your Unity Authentication account and its Cloud Save player data. This includes mobile progress backups, currencies, items, account benefits from purchases, draw records, passes, VIP status, attendance and personal in-game mail. <strong>Deleted accounts and progress cannot be recovered.</strong> Deletion does not automatically refund purchases.</p>
+<p><strong>When you delete in the mobile app,</strong> the app also tries to remove the local progress files on that device after server deletion and prompts you to restart as a guest. Local removal can fail. Copies may remain on other devices and in operating system backups.</p>
+<p><strong>When you request deletion by email,</strong> we cannot remotely erase local files. Once you receive the result, you can clear the app’s data or uninstall it on Android. On iOS, choose Delete App. Offload App leaves local data on the device. Check each device that may have a copy.</p>
+<p>Your Google, Apple and Steam accounts and the stores’ transaction histories remain with those providers. PC save files, Steam Cloud, Steam stats and Steam leaderboards are also managed separately.</p>
+<p>Deleting an account in the Game or turning off <strong>Settings &gt; Privacy &gt; Gameplay Data Collection</strong> stops collection on that installation and requests deletion using the available analytics identifiers. You can turn off analytics and keep your game account.</p>
+<p>We ask Unity to delete data collected through Unity Analytics on Steam and mobile.</p>
+<h3>Deletion procedure for mobile versions with GA4 enabled only</h3>
+<p>As of December 29, 2026, we have not yet enabled Google Analytics for Firebase (GA4) collection for the public. Future versions with GA4 enabled will continue to request deletion of earlier Unity Analytics data.</p>
+<p>Before GA4 collection begins, the app stores the app instance ID and a random verification value on your device and registers them with our game server on Unity. The server stores one-way hashes of both values and a registration status to verify deletion requests.</p>
+<p>When you turn collection off or delete your account in the app, the app resets local GA4 analytics data and requests deletion from the server. The server checks the registered verification value and sends the app instance ID to Google to request deletion. Once Google acknowledges the request, the server removes the registration record. The app clears the pending request when it receives confirmation.</p>
+<p>If a request fails, the app retries pending requests stored on the device when you next open or return to the app. Clearing app data or deleting the app can remove pending requests and identifiers. The provider may finish processing a request later. A Player ID differs from the GA4 app instance ID, so we may be unable to locate an installation’s analytics using email alone. You can also contact us by email about other devices or an app you have already removed.</p>
+<h3>Records kept separately after account deletion</h3>
+<ul>
+<li>We hide your name and score from in-game leaderboards and delete pending reviews. The underlying leaderboard may still contain your display name and score. We keep a separate record of the Player ID, time and reason to keep the entry hidden.</li>
+<li>We clear the current owner link from mobile purchase verification records. To prevent duplicate grants and handle refunds, we may retain product and order or transaction identifiers, status, purchase or cancellation times and previous account transfers. We set an expiry date five years after purchase, or five years after cancellation for a cancellation recorded without the original purchase.</li>
+<li>If you received a Steam first-purchase item, we keep a one-way hash of the Steam ID, the item IDs and the recording time separately for five years from account deletion to prevent duplicate grants.</li>
+</ul>
+<p>We process requests promptly after the necessary checks, including account verification, and tell you the outcome within 10 days of the request. If the law requires us to keep any information, we will identify that information and the legal basis and keep it for the required period.</p>
 
 <h2>5. Your rights and account deletion requests</h2>
-<p>You can withdraw analytics consent or opt out of analytics collection at any time by turning off "Gameplay Data Collection" under "Privacy" in the Game's Settings. Turning it off while collection is on also requests analytics data deletion. If the service is not ready, the deletion request is sent once it is ready.</p>
-<p>In the mobile version, you can withdraw ad measurement consent or opt out at any time by turning off "Ad Measurement" under "Privacy" in the Game's Settings. You can also opt out of targeted ads from many companies at <a href="https://www.aboutads.info/choices">https://www.aboutads.info/choices</a>. On iOS you can also turn off tracking under Settings &gt; Privacy &amp; Security &gt; Tracking, and on Android you can delete or reset your advertising ID in your device settings.</p>
+<p>To request deletion of analytics only, turn off Gameplay Data Collection and confirm. Your game account and progress remain available. Check this setting on each device where you want to stop collection.</p>
+<p>Turning off Ad Measurement on mobile stops sending ad measurement events to Meta and disables personalization for new AdMob ad requests. You may still see an ad loaded before the change. Processing for ad delivery, diagnostics and fraud prevention may continue.</p>
+<p>When Google offers additional choices, you can change them under <strong>Settings &gt; Privacy &gt; Ad Privacy Settings</strong>. On iOS, manage tracking under Settings &gt; Privacy &amp; Security &gt; Tracking. On Android, you can delete or reset the advertising ID in device settings.</p>
 <p>You can opt out of event and sale news at any time, free of charge, with the Unsubscribe button on a notification or in the notification settings of the Game.</p>
-<p>To request deletion of your account and associated data, email <a href="mailto:dyddyddnr@naver.com?subject=Alice%3A%20Defense%20account%20deletion%20request">dyddyddnr@naver.com</a>. Use the subject “Alice: Defense account deletion request” and include your platform, sign-in method, and Player ID if you know it. You can contact us by email even if you do not know your Player ID or have uninstalled the app. We will individually advise you of any minimal additional information needed to verify your account. Do not send passwords, verification codes, sign-in tokens, or identity documents.</p>
-<p>Full instructions: <a href="account-deletion.html">Alice: Defense account and data deletion request</a></p>
-<p>For other access or correction requests, contact us using the details below.</p>
+<p>To delete a game account, including a guest account, go to <strong>Settings &gt; Privacy &gt; Delete Account</strong> and confirm twice. You can also request deletion by emailing <a href="mailto:dyddyddnr@naver.com?subject=Alice%3A%20Defense%20account%20deletion%20request">dyddyddnr@naver.com</a> without the app. Do not send passwords, verification codes, sign-in tokens or identity documents.</p>
+<p><a href="account-deletion.html#en">Account and data deletion instructions for each device</a></p>
+<p>Contact us using Section 8 for other requests, including access, correction, erasure and restriction of processing.</p>
 
 <h2>6. Children</h2>
 <p>Users under the age of 14 may agree to gameplay data collection and ad measurement only with the consent of a parent or legal guardian. In countries where the consent prompt is not shown, a parent or legal guardian can turn off gameplay data collection and ad measurement in the Game's Settings.</p>
@@ -288,9 +346,9 @@ a { color: var(--accent); overflow-wrap: anywhere; }
 </ul>
 
 <h2>9. Changes</h2>
+<p>On December 29, 2026, we clarified how we handle mobile analytics, rewarded ads and progress backups, and which records we delete or retain when you delete your account.</p>
 <p>If this policy changes, we will notify you in the Game or on this page.</p>
 </section>
 </main>
 </body>
 </html>
-
