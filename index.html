@@ -66,12 +66,12 @@ a { color: var(--accent); overflow-wrap: anywhere; }
 
 <section id="ko" lang="ko">
 <h1>Alice: Defense 개인정보 처리방침</h1>
-<p class="date">시행일 2026년 12월 29일</p>
+<p class="date">시행일 2027년 1월 1일</p>
 <p>YongHyeseung(이하 "개발자")은 Alice: Defense(이하 "게임")를 제공하면서 아래와 같이 개인정보를 처리합니다.</p>
 
 <h2>1. 수집 항목과 저장 위치</h2>
-<p>이 방침의 시행일 기준으로 Steam과 스토어 심사를 통과한 모바일 버전은 플레이 분석에 <strong>Unity Analytics</strong>를 사용합니다. 일반 이용자를 대상으로 한 <strong>Google Analytics for Firebase(GA4)</strong> 수집은 아직 시작하지 않았습니다.</p>
-<p>이 방침에서 GA4에 관한 설명은 향후 GA4가 활성화된 모바일 버전에만 적용됩니다. 해당 버전은 기존 수집 거부 설정을 유지하며, Unity Analytics 수집을 허용했던 경우에도 그 선택을 GA4 동의로 옮기지 않습니다. 앱이 서버에 삭제 요청을 위한 정보를 등록한 뒤에만 GA4 수집을 시작합니다.</p>
+<p>Steam 버전과 이전 모바일 버전은 플레이 분석에 <strong>Unity Analytics</strong>를 사용합니다. iOS 1.0.8과 Android 빌드 2000002부터는 <strong>Google Analytics for Firebase(GA4)</strong>를 사용합니다.</p>
+<p>이 방침에서 GA4에 관한 설명은 GA4가 활성화된 모바일 버전에만 적용됩니다. 해당 버전은 기존 수집 거부 설정을 유지하며, Unity Analytics 수집을 허용했던 경우에도 그 선택을 GA4 동의로 옮기지 않습니다. 앱이 서버에 삭제 요청을 위한 정보를 등록한 뒤에만 GA4 수집을 시작합니다.</p>
 <p>iOS에서는 모든 국가에서 동의를 받습니다. Android와 Steam에서는 유럽경제지역(EEA), 영국, 스위스, 튀르키예, 대한민국, 중국에서 이용하거나 국가를 확인할 수 없을 때 ‘플레이 데이터 수집’에 동의한 경우에만 수집합니다. 그 밖의 지역에서는 별도 동의 창 없이 수집을 시작할 수 있습니다. 언제든 설정의 ‘개인정보’에서 끌 수 있습니다.</p>
 <p>국가는 동의 창을 표시할지 정하는 데에만 사용합니다. Steam 버전은 Steam이 제공하는 접속 국가를, Android 버전은 통신망·SIM 국가, 기기 지역, 시간대를 기기 안에서 확인하며, 확인한 국가 정보는 저장하거나 전송하지 않습니다.</p>
 <ul>
@@ -167,10 +167,10 @@ a { color: var(--accent); overflow-wrap: anywhere; }
 <p>게임에서 계정을 삭제하거나 <strong>설정 &gt; 개인정보 &gt; 플레이 데이터 수집</strong>을 끄면 해당 설치본의 분석 수집이 중단되고, 확인 가능한 분석 식별자로 삭제를 요청합니다. 계정을 유지한 채 분석 수집만 끌 수도 있습니다.</p>
 <p>Steam과 모바일에서 Unity Analytics로 수집한 정보는 Unity에 삭제를 요청합니다.</p>
 <h3>GA4를 사용하는 모바일 버전에만 적용되는 절차</h3>
-<p>2026년 12월 29일 기준으로 일반 이용자를 대상으로 한 GA4 수집은 아직 시작하지 않았습니다. 향후 GA4를 사용하는 버전에서도 기존 Unity 분석 정보에 대한 삭제 요청은 유지됩니다.</p>
+<p>GA4를 사용하는 버전에서도 기존 Unity 분석 정보에 대한 삭제 요청은 유지됩니다.</p>
 <p>GA4 수집을 시작하기 전에 앱은 삭제 요청을 확인하는 데 쓸 앱 인스턴스 ID와 무작위 확인값을 기기에 저장하고 Unity 게임 서버에 등록합니다. 서버는 두 값을 각각 일방향으로 변환한 값과 등록 상태를 보관합니다.</p>
 <p>수집을 철회하거나 앱에서 계정을 삭제하면 기기의 GA4 분석 데이터를 초기화하고 서버에 삭제를 요청합니다. 서버는 등록된 확인값을 대조한 뒤 Google에 앱 인스턴스 ID를 보내 분석 정보 삭제를 요청합니다. Google이 요청을 접수하면 서버는 등록 기록을 삭제하고, 앱은 처리 결과를 받은 뒤 기기에서 대기 중인 요청을 지웁니다.</p>
-<p>전송에 실패하면 다음에 앱을 실행하거나 앱으로 돌아올 때 기기에 남아 있는 요청을 다시 보냅니다. 앱 데이터를 지우거나 앱을 삭제하면 대기 중인 요청과 식별자가 사라질 수 있습니다. 외부 서비스가 실제로 삭제를 마치는 시점은 요청 시점과 다를 수 있습니다. Player ID와 GA4 앱 인스턴스 ID는 서로 달라 이메일만으로는 개별 설치본의 분석 기록을 찾기 어려울 수 있습니다. 다른 기기나 이미 지운 앱에 대한 요청도 이메일로 문의해 주세요.</p>
+<p>전송에 실패하면 다음에 앱을 실행하거나 앱으로 돌아올 때 기기에 남아 있는 요청을 다시 보냅니다. Google에 바로 요청하지 못하면 서버가 앱 인스턴스 ID와 요청 시각을 보관했다가 다시 요청하고, Google이 접수하면 지웁니다. 앱 데이터를 지우거나 앱을 삭제하면 대기 중인 요청과 식별자가 사라질 수 있습니다. 외부 서비스가 실제로 삭제를 마치는 시점은 요청 시점과 다를 수 있습니다. Player ID와 GA4 앱 인스턴스 ID는 서로 달라 이메일만으로는 개별 설치본의 분석 기록을 찾기 어려울 수 있습니다. 다른 기기나 이미 지운 앱에 대한 요청도 이메일로 문의해 주세요.</p>
 <h3>계정 삭제 후 별도로 관리하는 기록</h3>
 <ul>
 <li>게임 내 순위표에서는 해당 계정의 이름과 기록을 숨기고 심사 대기 건을 삭제합니다. 순위표 원본에는 표시 이름과 점수가 남을 수 있고, 다시 노출되지 않도록 Player ID와 처리 시각, 사유를 별도로 기록합니다.</li>
@@ -203,18 +203,19 @@ a { color: var(--accent); overflow-wrap: anywhere; }
 </ul>
 
 <h2>9. 변경</h2>
+<p>2027년 1월 1일에 GA4를 사용하는 모바일 버전(iOS 1.0.8, Android 빌드 2000002부터)과 분석 정보 삭제 요청의 처리 방식에 관한 설명을 반영했습니다.</p>
 <p>2026년 12월 29일에 모바일 플레이 분석과 보상형 광고, 게임 진행 백업, 계정 삭제 시 삭제되거나 별도로 보관되는 정보에 관한 설명을 보완했습니다.</p>
 <p>이 방침이 바뀌면 게임 내 공지 또는 이 페이지를 통해 알립니다.</p>
 </section>
 
 <section id="en" lang="en">
 <h1>Alice: Defense Privacy Policy</h1>
-<p class="date">Effective December 29, 2026</p>
+<p class="date">Effective January 1, 2027</p>
 <p>YongHyeseung ("we") processes personal information as described below when providing Alice: Defense (the "Game").</p>
 
 <h2>1. Data we process and where it is stored</h2>
-<p>As of the effective date of this policy, the Steam version and the mobile versions approved by the app stores use <strong>Unity Analytics</strong> for gameplay analytics. We have not yet enabled <strong>Google Analytics for Firebase (GA4)</strong> collection for the public.</p>
-<p>The GA4 provisions in this policy apply only to future mobile versions with GA4 enabled. These versions honor a previous opt-out. A previous opt-in to Unity Analytics does not transfer to GA4. GA4 collection can begin only after the app registers the information needed to request deletion with our server.</p>
+<p>The Steam version and earlier mobile versions use <strong>Unity Analytics</strong> for gameplay analytics. Starting with version 1.0.8 on iOS and build 2000002 on Android, the mobile Game uses <strong>Google Analytics for Firebase (GA4)</strong>.</p>
+<p>The GA4 provisions in this policy apply only to mobile versions with GA4 enabled. These versions honor a previous opt-out. A previous opt-in to Unity Analytics does not transfer to GA4. GA4 collection can begin only after the app registers the information needed to request deletion with our server.</p>
 <p>On iOS we ask for consent in all countries. On Android and Steam, we collect analytics only with your consent in the European Economic Area (EEA), the United Kingdom, Switzerland, Türkiye, the Republic of Korea and China, or if we cannot determine your country. Elsewhere collection may start without a separate prompt. You can turn off Gameplay Data Collection at any time under Privacy in Settings.</p>
 <p>We use your country only to decide whether to show the consent prompt. The Steam version uses the connection country provided by Steam. The Android version checks the network and SIM country, device region, and time zone on the device. We do not store or send the country information we check.</p>
 <ul>
@@ -310,10 +311,10 @@ a { color: var(--accent); overflow-wrap: anywhere; }
 <p>Deleting an account in the Game or turning off <strong>Settings &gt; Privacy &gt; Gameplay Data Collection</strong> stops collection on that installation and requests deletion using the available analytics identifiers. You can turn off analytics and keep your game account.</p>
 <p>We ask Unity to delete data collected through Unity Analytics on Steam and mobile.</p>
 <h3>Deletion procedure for mobile versions with GA4 enabled only</h3>
-<p>As of December 29, 2026, we have not yet enabled Google Analytics for Firebase (GA4) collection for the public. Future versions with GA4 enabled will continue to request deletion of earlier Unity Analytics data.</p>
+<p>Versions with GA4 continue to request deletion of earlier Unity Analytics data.</p>
 <p>Before GA4 collection begins, the app stores the app instance ID and a random verification value on your device and registers them with our game server on Unity. The server stores one-way hashes of both values and a registration status to verify deletion requests.</p>
 <p>When you turn collection off or delete your account in the app, the app resets local GA4 analytics data and requests deletion from the server. The server checks the registered verification value and sends the app instance ID to Google to request deletion. Once Google acknowledges the request, the server removes the registration record. The app clears the pending request when it receives confirmation.</p>
-<p>If a request fails, the app retries pending requests stored on the device when you next open or return to the app. Clearing app data or deleting the app can remove pending requests and identifiers. The provider may finish processing a request later. A Player ID differs from the GA4 app instance ID, so we may be unable to locate an installation’s analytics using email alone. You can also contact us by email about other devices or an app you have already removed.</p>
+<p>If a request fails, the app retries pending requests stored on the device when you next open or return to the app. If the server cannot reach Google right away, it keeps the app instance ID and the time of the request, sends the request again later and deletes both once Google acknowledges it. Clearing app data or deleting the app can remove pending requests and identifiers. The provider may finish processing a request later. A Player ID differs from the GA4 app instance ID, so we may be unable to locate an installation’s analytics using email alone. You can also contact us by email about other devices or an app you have already removed.</p>
 <h3>Records kept separately after account deletion</h3>
 <ul>
 <li>We hide your name and score from in-game leaderboards and delete pending reviews. The underlying leaderboard may still contain your display name and score. We keep a separate record of the Player ID, time and reason to keep the entry hidden.</li>
@@ -346,6 +347,7 @@ a { color: var(--accent); overflow-wrap: anywhere; }
 </ul>
 
 <h2>9. Changes</h2>
+<p>On January 1, 2027, we updated this policy to cover the mobile versions that use GA4 (starting with iOS 1.0.8 and Android build 2000002) and how we handle requests to delete analytics data.</p>
 <p>On December 29, 2026, we clarified how we handle mobile analytics, rewarded ads and progress backups, and which records we delete or retain when you delete your account.</p>
 <p>If this policy changes, we will notify you in the Game or on this page.</p>
 </section>
